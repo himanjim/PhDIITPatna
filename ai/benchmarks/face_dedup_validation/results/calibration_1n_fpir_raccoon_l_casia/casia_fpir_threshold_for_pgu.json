@@ -1,0 +1,7 @@
+{
+  "note": "Derived from CASIA-FaceV5 search-level FPIR calibration (celeba_1n_fpir_recalibration.py, target FPIR 0.3%) so that pgu_beard_raccoon.py can read it via --calibration-json",
+  "selected": {
+    "tau_l2": 1.076570911125467,
+    "tau_sq_l2": 1.1590049266815183
+  }
+}

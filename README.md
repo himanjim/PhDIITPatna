@@ -17,7 +17,7 @@ Two parts of the repository are self-contained and reproduce without a network, 
 - The AccumVote chaincode test suite in `fabric/chaincode/accumvote/`. It runs against mocked Fabric interfaces. The vendor tree is not committed, so run `go mod vendor` once first. See that directory's README.
 - The public verification tools in `fabric/tools/`. `export_freeze.js` builds the verification pack that a published election exposes and `verify_public.py` runs the public checks over it. Both use only the standard library of their language, and their tests read a fixture the chaincode itself produced. See that directory's README.
 
-The face de-duplication validation study in `ai/benchmarks/face_dedup_validation/` is reproducible too, but it needs its own Python environment and the CelebA and PGU-Face datasets, which are not redistributed here. Its README sets out the procedure.
+The face de-duplication validation study in `ai/benchmarks/face_dedup_validation/` is reproducible too, but it needs its own Python environment and the CASIA-FaceV5, Color FERET and PGU-Face datasets, which are not redistributed here. Its README sets out the procedure.
 
 ## Nature of the repository
 

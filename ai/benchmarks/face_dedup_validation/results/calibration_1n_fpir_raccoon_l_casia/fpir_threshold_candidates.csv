@@ -1,0 +1,5 @@
+threshold_name,target_fpir,tau_l2,tau_sq_l2,observed_fpir_on_calibration,nonmated_queries_in_calibration,mated_queries_in_calibration,rank1_identification_rate_on_calibration,detection_rate_on_calibration,fnir_on_calibration,wrong_nearest_identity_count_on_calibration,correct_identity_but_over_threshold_count_on_calibration
+fpir_0.01,0.01,1.0805729151761148,1.1676378250122068,0.0136,1250,3750,1.0,1.0,0.0,0,0
+fpir_0.003,0.003,1.076570911125467,1.1590049266815183,0.008,1250,3750,1.0,1.0,0.0,0,0
+fpir_0.001,0.001,1.076570911125467,1.1590049266815183,0.008,1250,3750,1.0,1.0,0.0,0,0
+legacy_1.15,,1.15,1.3224999999999998,0.128,1250,3750,1.0,1.0,0.0,0,0

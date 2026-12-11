@@ -1,0 +1,29 @@
+{
+  "method": "search-level 1:N FPIR calibration on CelebA calibration identities using cached raccoon_l embeddings",
+  "seed": 20260919,
+  "gallery_size_for_calibration": 300,
+  "repeats": 25,
+  "nonmated_per_repeat": 200,
+  "target_fpirs": [
+    0.01,
+    0.003,
+    0.001
+  ],
+  "primary_threshold_name": "fpir_0.003",
+  "preferred_threshold": {
+    "threshold_name": "fpir_0.003",
+    "target_fpir": 0.003,
+    "tau_l2": 1.1170600871809908,
+    "tau_sq_l2": 1.2478232383728027,
+    "observed_fpir_on_calibration": 0.00404040404040404,
+    "nonmated_queries_in_calibration": 2475,
+    "mated_queries_in_calibration": 7404,
+    "rank1_identification_rate_on_calibration": 1.0,
+    "detection_rate_on_calibration": 1.0,
+    "fnir_on_calibration": 0.0,
+    "wrong_nearest_identity_count_on_calibration": 0,
+    "correct_identity_but_over_threshold_count_on_calibration": 0
+  },
+  "nonmated_queries_total": 2475,
+  "mated_queries_total": 7404
+}

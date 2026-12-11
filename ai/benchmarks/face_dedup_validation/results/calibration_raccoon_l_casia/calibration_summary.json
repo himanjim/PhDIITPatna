@@ -1,0 +1,51 @@
+{
+  "software": "InsightFace 2.0",
+  "model_pack": "raccoon_l",
+  "recognition_model": "w600k_r50.onnx",
+  "seed": 20260919,
+  "identity_split": "/sessions/rcw-01mon8rn3uevznzwdbjrgpa9/mnt/CASIA-FaceV5/_raccoon_l/casia_identity_split.json",
+  "calibration_identities": 200,
+  "evaluation_identities": 299,
+  "calibration_images_embedded": 800,
+  "positive_pairs": 1200,
+  "negative_pairs": 200000,
+  "target_fmr": 0.001,
+  "selected": {
+    "tau_l2": 1.1340000000000003,
+    "tau_sq_l2": 1.2859560000000008,
+    "fmr": 0.00098,
+    "fnmr": 0.0,
+    "accuracy": 0.9990258449304175,
+    "precision": 0.8595988538681948,
+    "recall": 1.0,
+    "f1": 0.9244992295839752,
+    "false_matches": 196,
+    "false_non_matches": 0
+  },
+  "eer_like": {
+    "tau_l2": 0.9930000000000002,
+    "tau_sq_l2": 0.9860490000000004,
+    "fmr": 0.0,
+    "fnmr": 0.0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_matches": 0,
+    "false_non_matches": 0
+  },
+  "legacy_tau_1_15": {
+    "tau_l2": 1.15,
+    "tau_sq_l2": 1.3224999999999998,
+    "fmr": 0.001645,
+    "fnmr": 0.0,
+    "accuracy": 0.9983648111332007,
+    "precision": 0.7848266841072596,
+    "recall": 1.0,
+    "f1": 0.8794430194210334,
+    "false_matches": 329,
+    "false_non_matches": 0
+  },
+  "positive_l2_mean": 0.6661087870597839,
+  "negative_l2_mean": 1.3744721412658691
+}

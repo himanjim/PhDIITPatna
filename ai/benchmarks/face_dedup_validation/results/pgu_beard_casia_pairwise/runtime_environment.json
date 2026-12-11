@@ -1,0 +1,19 @@
+{
+  "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "insightface": "2.1",
+  "onnxruntime_gpu": "not-installed",
+  "faiss_cpu": "1.16.1",
+  "numpy": "2.2.6",
+  "opencv_python_headless": "5.1.0.95",
+  "onnxruntime_available_providers": [
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "model_pack": "raccoon_l",
+  "model_file_sha256": {
+    "det_10g_wo.onnx": "9f68c41d8150ec20939e5527bca5686d2fb921b5a4c1f2554d618e70c73e6b5b",
+    "face_verifier_resnet34.onnx": "2876b3e03603d6c0d9749aec325aba66eb9c4977a4e8efdc44369ac0dfe1abb3",
+    "w600k_r50.onnx": "4c06341c33c2ca1f86781dab0e829f88ad5b64be9fba56e56bc9ebdefc619e43"
+  }
+}

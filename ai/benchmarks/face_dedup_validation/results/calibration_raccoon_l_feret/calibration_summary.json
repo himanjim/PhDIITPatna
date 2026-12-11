@@ -1,0 +1,51 @@
+{
+  "software": "InsightFace 2.0",
+  "model_pack": "raccoon_l",
+  "recognition_model": "w600k_r50.onnx",
+  "seed": 20260919,
+  "identity_split": "/sessions/rcw-01mon8rn3uevznzwdbjrgpa9/mnt/Documents/colorferet_frontal/feret_identity_split.json",
+  "calibration_identities": 400,
+  "evaluation_identities": 592,
+  "calibration_images_embedded": 865,
+  "positive_pairs": 572,
+  "negative_pairs": 200000,
+  "target_fmr": 0.001,
+  "selected": {
+    "tau_l2": 1.2460000000000004,
+    "tau_sq_l2": 1.5525160000000011,
+    "fmr": 0.00098,
+    "fnmr": 0.0,
+    "accuracy": 0.9990227948068524,
+    "precision": 0.7447916666666666,
+    "recall": 1.0,
+    "f1": 0.8537313432835821,
+    "false_matches": 196,
+    "false_non_matches": 0
+  },
+  "eer_like": {
+    "tau_l2": 0.8600000000000001,
+    "tau_sq_l2": 0.7396000000000001,
+    "fmr": 0.0,
+    "fnmr": 0.0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_matches": 0,
+    "false_non_matches": 0
+  },
+  "legacy_tau_1_15": {
+    "tau_l2": 1.15,
+    "tau_sq_l2": 1.3224999999999998,
+    "fmr": 0.0,
+    "fnmr": 0.0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_matches": 0,
+    "false_non_matches": 0
+  },
+  "positive_l2_mean": 0.48613062500953674,
+  "negative_l2_mean": 1.405693769454956
+}

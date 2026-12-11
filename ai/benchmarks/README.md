@@ -18,9 +18,10 @@ validation study.
 ## Subdirectories
 
 - `face_dedup_validation/` holds the face de-duplication validation study: threshold
-  calibration for the `raccoon_l` pipeline, the CelebA large-gallery 1:N experiment,
+  calibration for the `raccoon_l` pipeline, 1:N identification on CASIA-FaceV5
+  (webcam capture) and Color FERET (including a cross-session returning-voter test),
   the search-level FPIR recalibration, and the PGU-Face beard and stubble robustness
-  test, together with the compact result artefacts the manuscript tables are drawn
+  test, together with the compact result artefacts the reported results are drawn
   from. It has a substantial README of its own and should be read through that file
   rather than through this one. Unlike the scripts above it is a self-contained
   study with its own `requirements.txt` and environment setup, and it uses the

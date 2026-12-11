@@ -1,0 +1,23 @@
+{
+  "dataset": "CelebA",
+  "seed": 20260919,
+  "backend": "local",
+  "tau_l2": 1.1340000000000003,
+  "tau_sq_l2": 1.2859560000000008,
+  "gallery_sizes": [
+    50,
+    100,
+    150,
+    200,
+    250
+  ],
+  "mated_probes_per_id": 1,
+  "nonmated_probes_per_id": 10,
+  "nonmated_limit": 10000,
+  "strict_one_face": false,
+  "rgb_before_triton": false,
+  "usable_identities": 299,
+  "selected_images_for_embedding": 745,
+  "successful_embeddings": 745,
+  "embedding_failures": 0
+}
