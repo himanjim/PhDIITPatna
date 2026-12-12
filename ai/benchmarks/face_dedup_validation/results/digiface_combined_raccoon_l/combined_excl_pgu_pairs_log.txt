@@ -1,0 +1,57 @@
+{
+  "dataset": "combined_excl_pgu_pairs",
+  "real_eval_identities": 1100,
+  "real_eval_images": 3734,
+  "synthetic_distractors_available": 33231,
+  "synthetic_detection_failures": 106,
+  "sizes": [
+    0,
+    33231
+  ],
+  "tau_l2": [
+    1.0766,
+    1.134,
+    1.15
+  ],
+  "real_nonmated_nn_l2": {
+    "min": 0.9938605052436358,
+    "p1": 1.0773368333354676,
+    "median": 1.2030212134526224
+  },
+  "real_to_synthetic_nn_l2": {
+    "min": 1.0905975428375554,
+    "p1": 1.1458725938374836,
+    "median": 1.2282848696948718
+  },
+  "synthetic_to_synthetic_nn_l2_first2000": {
+    "min": 0.8496608624507683,
+    "p1": 0.965381388664823,
+    "median": 1.1063677641222662
+  },
+  "synthetic_mated_l2": {
+    "pairs": 993,
+    "median": 0.9152002287132668,
+    "share_within": {
+      "1.0766": 0.9093655589123867,
+      "1.134": 0.9667673716012085,
+      "1.15": 0.9778449144008057
+    }
+  },
+  "synthetic_nonmated_within_tau_first2000": {
+    "1.0766": 0.253,
+    "1.134": 0.7575,
+    "1.15": 0.866
+  }
+}
+N=0      tau=1.0766 synthetic-hit searches 0/3734 (0.000%, CI hi 0.103%) pairs<=tau 0
+N=0      tau=1.1340 synthetic-hit searches 0/3734 (0.000%, CI hi 0.103%) pairs<=tau 0
+N=0      tau=1.1500 synthetic-hit searches 0/3734 (0.000%, CI hi 0.103%) pairs<=tau 0
+N=33231  tau=1.0766 synthetic-hit searches 0/3734 (0.000%, CI hi 0.103%) pairs<=tau 0
+N=33231  tau=1.1340 synthetic-hit searches 20/3734 (0.536%, CI hi 0.826%) pairs<=tau 22
+N=33231  tau=1.1500 synthetic-hit searches 50/3734 (1.339%, CI hi 1.761%) pairs<=tau 59
+N=0      tau=1.0766 FPIR 0.064% (real 0.064%, synth 0.000%) FNIR 0.038% rank1 99.962% synth-rank1 0.000%
+N=0      tau=1.1340 FPIR 2.223% (real 2.223%, synth 0.000%) FNIR 0.038% rank1 99.962% synth-rank1 0.000%
+N=0      tau=1.1500 FPIR 4.280% (real 4.280%, synth 0.000%) FNIR 0.038% rank1 99.962% synth-rank1 0.000%
+N=33231  tau=1.0766 FPIR 0.064% (real 0.064%, synth 0.000%) FNIR 0.038% rank1 99.962% synth-rank1 0.000%
+N=33231  tau=1.1340 FPIR 2.743% (real 2.223%, synth 0.536%) FNIR 0.038% rank1 99.962% synth-rank1 0.000%
+N=33231  tau=1.1500 FPIR 5.438% (real 4.280%, synth 1.316%) FNIR 0.038% rank1 99.962% synth-rank1 0.000%

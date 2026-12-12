@@ -44,7 +44,12 @@ The datasets are not redistributed in this repository. Each must be obtained fro
 224 subjects, each photographed in four conditions. The primary test compares condition 1 (clean or nearly clean-shaven) with condition 3 (beard/stubble), in both directions. Two data issues affect the results:
 
 - subjects 125 and 206 contain byte-identical image files, i.e. one person stored in two folders;
-- subjects 21 and 29 are very close look-alikes.
+- subjects 21 and 29 are very close look-alikes;
+- subjects 185 and 24 match as closely as 21 and 29. In both pairs, every image combination lies at a distance typical of the same person, and the images alone cannot show whether each pair is one person recorded twice or close relatives.
+
+### DigiFace-1M (synthetic distractors)
+
+Synthetic faces rendered with a computer-graphics pipeline (Bae et al., WACV 2023), released for non-commercial research. They depict no real persons. Only the first archive of part 2 is used (`subjects_100000-133332_5_imgs.zip`: 33,333 identities, five 112×112 images each). Image 0 of each identity serves as a distractor. The crops are close to, but not exactly in, ArcFace alignment (median landmark deviation about 6 px), so `digiface_embed.py` re-detects and re-aligns them through the same pipeline as the real images.
 
 ## Repository layout
 
@@ -66,6 +71,9 @@ face_dedup_validation/
 ├── celeba_1n_fpir_recalibration.py
 ├── celeba_rethreshold_existing_results.py
 ├── pgu_beard_raccoon.py
+├── digiface_embed.py
+├── build_combined_gallery.py
+├── distractor_scale_eval.py
 ├── casia_identity_split.json
 ├── feret_identity_split.json
 └── results/
@@ -90,6 +98,12 @@ The 1:N scripts take any dataset given as an image root (`--images`), an identit
 - `celeba_1n_fpir_recalibration.py` selects thresholds from the search-level false-positive identification rate (FPIR). It runs 25 repeated 1:N searches over the calibration identities, then re-thresholds an existing 1:N run without re-embedding.
 - `celeba_rethreshold_existing_results.py` applies candidate thresholds to saved 1:N query details.
 - `pgu_beard_raccoon.py` evaluates clean-shaven versus beard/stubble change on PGU-Face. A duplicate counts as detected only when the true subject is the nearest gallery identity and lies within the threshold. The script audits the dataset structure before inference.
+
+### Gallery-size stress test
+
+- `digiface_embed.py` embeds DigiFace-1M crops resumably into shards: crop ×2, pad to 320×320, then `det_10g_wo` → `norm_crop` → `w600k_r50`. It runs on CPU; `--time-budget` limits each call.
+- `build_combined_gallery.py` pools the Color FERET and CASIA-FaceV5 evaluation identities with PGU-Face (all subjects except 206) into one embedding cache, identity file and split, with dataset-prefixed identities.
+- `distractor_scale_eval.py` searches a real gallery with 0 to N synthetic identities added. It runs 20 random enrolled/withheld partitions of the evaluation identities and searches every image of a withheld identity. It reports FPIR (split into real and synthetic hits), FNIR, Rank-1 and the per-distractor match rate. A hit means `d² <= tau²`, as in `celeba_1n_eval.py`.
 
 ## Key results
 
@@ -164,6 +178,23 @@ Faces were not detected in:
 
 These cases are reported separately in each run's `embedding_failures.csv`. Operationally, failure to acquire triggers re-capture.
 
+### Synthetic distractors and combined real gallery
+
+20 random partitions; gallery = enrolled real identities + N synthetic identities.
+
+| Gallery | Synthetic N | Mated / non-mated searches | Rank-1 within 1.077 | FNIR at 1.077 | FPIR at 1.077 | FPIR at 1.15 |
+|---|---:|---:|---:|---:|---:|---:|
+| Color FERET | 0 | 12,198 / 18,482 | 100.00% | 0.00% | 0.00% | 0.10% |
+| Color FERET | 33,231 | 12,198 / 18,482 | 100.00% | 0.00% | 0.00% | 0.69% |
+| CASIA-FaceV5 | 0 | 11,920 / 15,000 | 100.00% | 0.00% | 0.19% | 9.21% |
+| CASIA-FaceV5 | 33,231 | 11,920 / 15,000 | 100.00% | 0.00% | 0.19% | 11.43% |
+| FERET + CASIA + PGU (1,102 ids) | 0 | 26,567 / 37,313 | 99.94% | 0.03% | 0.16% | 4.39% |
+| FERET + CASIA + PGU (1,102 ids) | 33,231 | 26,567 / 37,313 | 99.94% | 0.03% | 0.16% | 5.52% |
+
+- **At 1.077, synthetic faces added no hits.** No real image fell within the threshold of a synthetic identity; the closest were L2 1.117 (FERET) and 1.091 (CASIA). FPIR at 1.077 comes only from real look-alikes within CASIA-FaceV5 and PGU-Face. Treating PGU 21/29 and 185/24 as duplicates gives a combined FPIR of 0.06%.
+- **Pooling datasets added no hits.** None of the 4.1 million cross-dataset non-mated pairs lies within 1.077.
+- **Synthetic distractors understate the risk.** At 1.15 a synthetic identity is about 17× (FERET) to 730× (CASIA) less likely than a real stranger to match, so this test is a lower bound. Real per-comparison rates at 1.077 extrapolate to FPIR ≤ 1.8% at N = 10,000 (FERET, upper bound) and about 20% (CASIA). See `results/digiface_distractor_raccoon_l/README.md`.
+
 ### Interpretation of scale
 
 The galleries here contain at most about 500 identities. Zero false positive identifications in 245–1,072 non-mated searches bounds FPIR at roughly 0.4–1.5% (95% upper limit), not at zero. The pairwise-calibrated rows show why a threshold has to be calibrated for search: at a fixed threshold, FPIR rises with gallery size. Larger electoral galleries will need the threshold re-checked with search-level calibration at the relevant scale.
@@ -225,6 +256,19 @@ python .\celeba_rethreshold_existing_results.py --thresholds .\results\calibrati
 
 `prepare_feret.py` writes `feret_identity_split.json` into its output folder. With the same seed and calibration size it reproduces the committed file.
 
+### DigiFace-1M distractors and combined gallery
+
+The FERET, CASIA and PGU caches are those written by the commands above.
+
+```powershell
+python .\digiface_embed.py --zip .\data\DigiFace1M\subjects_100000-133332_5_imgs.zip --out .\cache\digiface_shards --shard 125 --time-budget 100000
+python .\distractor_scale_eval.py --name feret --cache .\cache\feret_raccoon_l.npz --identity-file .\data\colorferet_frontal\feret_identity_frontal.txt --image-root .\data\colorferet_frontal\images --split .\feret_identity_split.json --shards .\cache\digiface_shards --out .\results\digiface_distractor_raccoon_l
+python .\distractor_scale_eval.py --name casia --cache .\cache\casia_raccoon_l.npz --identity-file .\data\casia_identity.txt --image-root .\data\CASIA-FaceV5 --split .\casia_identity_split.json --shards .\cache\digiface_shards --out .\results\digiface_distractor_raccoon_l
+python .\build_combined_gallery.py --feret-cache .\cache\feret_raccoon_l.npz --feret-identity-file .\data\colorferet_frontal\feret_identity_frontal.txt --feret-image-root .\data\colorferet_frontal\images --feret-split .\feret_identity_split.json --casia-cache .\cache\casia_raccoon_l.npz --casia-identity-file .\data\casia_identity.txt --casia-image-root .\data\CASIA-FaceV5 --casia-split .\casia_identity_split.json --pgu-cache .\cache\pgu_raccoon_l.npz --pgu-image-root .\data\pgu --out-dir .\cache\combined
+python .\distractor_scale_eval.py --name combined --cache .\cache\combined\combined_cache.npz --identity-file .\cache\combined\combined_identity.txt --image-root /combined --split .\cache\combined\combined_split.json --shards .\cache\digiface_shards --sizes 0 33231 --tau-l2 1.0766 1.134 1.15 --out .\results\digiface_combined_raccoon_l
+python .\distractor_scale_eval.py --name combined_excl_pgu_pairs --cache .\cache\combined\combined_cache.npz --identity-file .\cache\combined\combined_identity.txt --image-root /combined --split .\results\digiface_combined_raccoon_l\combined_split_sens.json --shards .\cache\digiface_shards --sizes 0 33231 --tau-l2 1.0766 1.134 1.15 --out .\results\digiface_combined_raccoon_l
+```
+
 ### PGU-Face at the CASIA thresholds
 
 `pgu_beard_raccoon.py` reads the threshold from `selected.tau_l2` of a calibration JSON. `results/calibration_1n_fpir_raccoon_l_casia/casia_fpir_threshold_for_pgu.json` carries the CASIA search-level threshold in that format.
@@ -243,6 +287,8 @@ python .\pgu_beard_raccoon.py --root .\data\pgu --calibration-json .\results\cal
 | `casia_1n_raccoon_l/`, `feret_1n_raccoon_l/`, `feret_1n_crosssession_raccoon_l/` | 1:N summary, run configuration, embedding failures |
 | `feret_1n_crosssession_rethresholded/` | cross-session summary at each candidate threshold |
 | `pgu_beard_casia_fpir/`, `pgu_beard_casia_pairwise/` | PGU-Face summary, query details, audit files, run configuration |
+| `digiface_distractor_raccoon_l/` | FERET and CASIA results with 0–33,231 synthetic identities: partition results, per-search synthetic hits, nearest synthetic identity per real image, summaries, README with interpretation |
+| `digiface_combined_raccoon_l/` | combined real gallery results (with and without PGU 29 and 24), its identity file and splits |
 | `runtime_environment_cpu_runs.json` | software versions of the CPU runs |
 
 `run_config.json` files record the absolute paths of the machine that produced them.
@@ -257,6 +303,8 @@ __pycache__/
 *.pyc
 *.zip
 ```
+
+DigiFace-1M images and their embedding shards (`cache/digiface_shards/`) are not committed either.
 
 Embedding caches are excluded because they are derived biometric templates and can be regenerated from the source datasets. Third-party face datasets are also excluded and must be obtained under their original licences.
 
@@ -301,4 +349,4 @@ A biometric candidate match is therefore an anomaly/de-duplication signal. Docum
 
 ## Research context
 
-These experiments support the AI component of the PhD research on secure, scalable and verifiable internet voting for India. They provide reproducible evidence of face de-duplication behaviour under webcam capture (CASIA-FaceV5), time between captures (Color FERET) and facial-hair change (PGU-Face). They do not claim demographic representativeness for the Indian electorate. CASIA-FaceV5 is East Asian, and Color FERET is predominantly White with few South Asian subjects.
+These experiments support the AI component of the PhD research on secure, scalable and verifiable internet voting for India. They provide reproducible evidence of face de-duplication behaviour under webcam capture (CASIA-FaceV5), time between captures (Color FERET) and facial-hair change (PGU-Face). They also include a gallery-size stress test with synthetic distractors (DigiFace-1M). They do not claim demographic representativeness for the Indian electorate. CASIA-FaceV5 is East Asian, and Color FERET is predominantly White with few South Asian subjects.

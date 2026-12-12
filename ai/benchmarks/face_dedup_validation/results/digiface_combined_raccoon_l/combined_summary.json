@@ -1,0 +1,45 @@
+{
+  "dataset": "combined",
+  "real_eval_identities": 1102,
+  "real_eval_images": 3738,
+  "synthetic_distractors_available": 33231,
+  "synthetic_detection_failures": 106,
+  "sizes": [
+    0,
+    33231
+  ],
+  "tau_l2": [
+    1.0766,
+    1.134,
+    1.15
+  ],
+  "real_nonmated_nn_l2": {
+    "min": 0.554176761153502,
+    "p1": 1.0751808131522453,
+    "median": 1.202788684004139
+  },
+  "real_to_synthetic_nn_l2": {
+    "min": 1.0905975428375554,
+    "p1": 1.145876630646504,
+    "median": 1.2282976093090303
+  },
+  "synthetic_to_synthetic_nn_l2_first2000": {
+    "min": 0.8496608624507683,
+    "p1": 0.965381388664823,
+    "median": 1.1063677641222662
+  },
+  "synthetic_mated_l2": {
+    "pairs": 993,
+    "median": 0.9152002287132668,
+    "share_within": {
+      "1.0766": 0.9093655589123867,
+      "1.134": 0.9667673716012085,
+      "1.15": 0.9778449144008057
+    }
+  },
+  "synthetic_nonmated_within_tau_first2000": {
+    "1.0766": 0.253,
+    "1.134": 0.7575,
+    "1.15": 0.866
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "dataset": "feret",
+  "real_eval_identities": 590,
+  "real_eval_images": 1828,
+  "synthetic_distractors_available": 33231,
+  "synthetic_detection_failures": 106,
+  "sizes": [
+    0,
+    1000,
+    3000,
+    10000,
+    33231
+  ],
+  "tau_l2": [
+    1.0766,
+    1.15
+  ],
+  "real_nonmated_nn_l2": {
+    "min": 1.1102155810741423,
+    "p1": 1.1556769488890484,
+    "median": 1.2416513393881052
+  },
+  "real_to_synthetic_nn_l2": {
+    "min": 1.1174500872839173,
+    "p1": 1.158754401193305,
+    "median": 1.2353640041799474
+  },
+  "synthetic_to_synthetic_nn_l2_first2000": {
+    "min": 0.8496608624507683,
+    "p1": 0.965381388664823,
+    "median": 1.1063677641222662
+  },
+  "synthetic_mated_l2": {
+    "pairs": 993,
+    "median": 0.9152002287132668,
+    "share_within": {
+      "1.0766": 0.9093655589123867,
+      "1.15": 0.9778449144008057
+    }
+  },
+  "synthetic_nonmated_within_tau_first2000": {
+    "1.0766": 0.253,
+    "1.15": 0.866
+  }
+}
