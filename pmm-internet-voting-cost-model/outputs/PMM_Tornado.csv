@@ -1,0 +1,26 @@
+input,group,low_label,high_label,net_low_cr,net_high_cr,base_cr,swing_cr
+Share of freed equivalents rationalised (base 0.5),Policy,0,1,-238.4734,140.004,-49.2347,378.4774
+Lok Sabha share of shared assets (base 1/2),Allocation,1/3,all,-7.6439,-174.0071,-49.2347,166.3632
+Internet share s (base 15%),Uptake,5%,30%,-111.7894,43.9154,-49.2347,155.7048
+Permanent establishment staff (base 150),Institution,75,300,-2.3597,-142.9847,-49.2347,140.625
+Supervised share q (base 30%),Channel mix,10%,50%,-0.1179,-98.3506,-49.2347,98.2326
+Cost per permanent staff (base Rs 25 lakh),Institution,Rs 15 lakh,Rs 40 lakh,-11.7347,-105.4847,-49.2347,93.75
+Avoidable conduct cost c (base midpoint),Station cost,"Rs 12,160","Rs 21,204",-84.9358,-13.5336,-49.2347,71.4022
+Software build (base Rs 150 crore),Institution,Rs 75 cr,Rs 300 cr,-30.4847,-86.7347,-49.2347,56.25
+Booth utilisation (base 70%),Operations,90%,50%,-30.7231,-82.548,-49.2347,51.8249
+Booth equipment life (base 5 years),Operations,7 yr,3 yr,-34.647,-83.2727,-49.2347,48.6258
+Unpriced items allowance (base none),Extension,none,"Rs 5,000/booth-day + Rs 25 cr",-49.2347,-91.6812,-49.2347,42.4465
+Officials per booth (base 3),Operations,2,4,-39.046,-59.4235,-49.2347,20.3775
+Certification per election (base Rs 10 crore),Institution,Rs 5 cr,Rs 25 cr,-44.2347,-64.2347,-49.2347,20.0
+Station-cost price uplift to 2026 (c and e),Price basis,0%,+10%,-49.2347,-30.3108,-49.2347,18.9239
+"Supervised-service load (audits, kiosk visits, referrals)",Extension,none,doubled-plus,-41.0939,-57.3746,-49.2347,16.2808
+Helpdesk contact rate (base 5%),Operations,2%,10%,-45.4168,-55.5979,-49.2347,10.1811
+Service operating window (base 90 days),Computing,30 d,180 d,-47.358,-52.0498,-49.2347,4.6917
+GPU price (base IndiaAI),Computing,IndiaAI,commercial,-49.2347,-53.6129,-49.2347,4.3782
+Redundancy (base two sites),Computing,one site,two sites,-47.0591,-49.2347,-49.2347,2.1756
+Peak factor (base 2),Computing,1.5,3,-48.6151,-50.467,-49.2347,1.8518
+Attempts per accepted vote (base 1.2),Computing,1.1,1.5,-48.7647,-50.6164,-49.2347,1.8518
+Ballot options (base 16),Computing,10,26,-48.919,-49.7559,-49.2347,0.8369
+Prompted liveness share (base 20%),Computing,10%,50%,-49.1285,-49.5357,-49.2347,0.4072
+Face-search index (base exact),Computing,approximate,exact,-48.8452,-49.2347,-49.2347,0.3895
+Retention of stored data (base 24 months),Computing,6 m,60 m,-49.1223,-49.4596,-49.2347,0.3373

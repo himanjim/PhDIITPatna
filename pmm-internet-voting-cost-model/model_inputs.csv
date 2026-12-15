@@ -1,0 +1,140 @@
+name,value,unit,evidence_class,source,location,notes
+E,979751847,electors,OBS,ECI (2025a); PIB (2024c),,Registered electors 2024 general election
+V,646420869,votes,OBS,ECI (2025a); PIB (2024c),,Votes polled 2024
+PS,1052664,stations,OBS,ECI (2025a); PIB (2024c),,Polling stations 2024 (set under the 1500-elector cap then in force)
+PC,543,constituencies,OBS,ECI (2025a),,Parliamentary constituencies
+phases,7,phases,OBS,ECI (2024d),,Polling phases 2024
+E_phase4,177000000,electors,OBS,ECI (2024d) press note phase 4,,Electors voting on busiest day (13 May 2024)
+PC_phase4,96,constituencies,OBS,ECI (2024d),,Constituencies voting on busiest day
+PS_phase4_max,192000,stations,OBS,ECI (2024) phase-4 press note,,Maximum polling stations active on one day (1.92 lakh)
+E_2019,911900000,electors,OBS,ECI (n.d.),,2019 electors (91.19 crore)
+V_2019,614700000,votes,OBS,ECI (n.d.),,2019 votes (61.47 crore)
+PS_2019,1037848,stations,OBS,ECI (n.d.),,2019 polling stations
+h1701_2018_19_A,474.25,INR crore,OBS,MoF Notes on Demands 2020-21 Demand 64 p.229,,Head 12.01 Lok Sabha Elections actual (outside the attributed 2019 cycle)
+h1701_2019_20_A,950.51,INR crore,OBS,MoF Notes on Demands 2021-22 Demand 64 p.233,,
+h1701_2020_21_A,13.87,INR crore,OBS,MoF Notes on Demands 2022-23 Demand 65,,
+h1701_2021_22_A,1299.86,INR crore,OBS,MoF Notes on Demands 2023-24 Demand 65 pp.233-234,,BE 2021-22 was 100.00; RE 1300.00
+h1701_2022_23_A,1444.03,INR crore,OBS,MoF Notes on Demands 2024-25 Demand 65,,BE and RE 2022-23 were 180.00
+h1701_2023_24_A,1550.94,INR crore,OBS,MoF Notes on Demands 2025-26 Demand 65 p.229,,BE 180.00; RE 1538.86 after supplementary demand
+h1701_2024_25_A,1732.02,INR crore,OBS,MoF Notes on Demands 2026-27 Demand 65 p.229,,BE 1000.00; RE 1500.00
+h1701_2025_26_RE,500.00,INR crore,EST_RE,MoF Notes on Demands 2026-27 Demand 65 p.229,,Revised estimate
+h1701_2026_27_BE,300.00,INR crore,EST_BE,MoF Notes on Demands 2026-27 Demand 65 p.229,,Budget estimate
+h1702_2024_25_A,414.78,INR crore,OBS,MoF (2026a) p.229,,Identity cards (wider envelope only)
+h1703_2024_25_A,2012.58,INR crore,OBS,MoF (2026a) p.229,,Other election expenses incl. rolls (wider envelope only)
+h18_2024_25_A,8.64,INR crore,OBS,MoF (2026a) p.229,,EVM head (wider envelope only)
+d66_2024_25_A,289.01,INR crore,OBS,MoF (2026b) p.232,,Election Commission net establishment (wider envelope only)
+rel_2014_1415,506.23,INR crore,OBS_REPORTED,Lok Sabha USQ 1837 (2022),,Provisional release for 2014 election; not independently checked
+rel_2014_1516,307.30,INR crore,OBS_REPORTED,Lok Sabha USQ 1837 (2022),,Not independently checked
+rel_2014_1617,1941.14,INR crore,OBS_REPORTED,Lok Sabha USQ 1837 (2022),,Not independently checked
+bu_price,7900,INR,PRICE_2023,ECI letter Feb 2023 via PTI (2024f),,Ballot unit tentative unit cost
+cu_price,9800,INR,PRICE_2023,ECI letter Feb 2023 via PTI (2024f),,Control unit
+vvpat_price,16000,INR,PRICE_2023,ECI letter Feb 2023 via PTI (2024f),,VVPAT unit
+bu_ratio,1.25,ratio,RULE,ECI EVM manual (2023b) p.14,,Units checked per station
+cu_ratio,1.25,ratio,RULE,ECI (2023b) p.14,,
+vvpat_ratio,1.35,ratio,RULE,ECI (2023b) p.14,,
+evm_life,15,years,REPORTED,ECI via PTI (2024f),,
+cycle_years,5,years,RULE,Constitution Art. 83,,Lok Sabha term
+ls_share,0.5,share,ASSUMPTION,Model assumption,,Share of multi-election assets charged to Lok Sabha
+po_lump,2000,INR,RULE_2025,DD India (2025); PTI (2026),,Presiding officer lump sum (2025 rates; 2024 paid lower rates)
+pollo_lump,1600,INR,RULE_2025,DD India (2025),,Polling officer lump sum
+n_pollo_station,3,persons,RULE,ECI manuals,,Polling officers per party in addition to presiding officer
+refresh_day,500,INR per person-day,RULE_2025,DD India (2025),,
+refresh_days,2,days,ASSUMPTION,Model assumption,,Days with refreshment allowance
+reserve,1.2,ratio,RULE,ECI practice,,20 percent reserve
+duty_days,4,days,ASSUMPTION,Model assumption based on ECI manuals,,Two training days + dispatch + poll (not time-and-motion)
+officials_ECI_sum,10300000,deployments,OBS_REPORTED,ECI (2024d) seven phase press notes summed,,Sum of phase figures; may count repeat deployments and wider roles
+c_low,12160,INR per station,DERIVED,Model assumption,,Allowance cost of one polling party at 2025 rates
+c_high,21204,INR per station,DERIVED_AVG,Model assumption,,Average 2024 direct-comparator cost per station; not marginal
+c_2019,50674,INR per station,DERIVED_AVG,Model assumption,,2019-cycle average; exploratory comparator only
+turnout_rounded,0.660,ratio,DERIVED,V/E rounded,,Rounded turnout for reference; the model uses exact V/E
+attempts,1.2,per accepted vote,ASSUMPTION,Model assumption,,Retries and replacement votes
+window_s,39600,seconds,RULE,ECI 11-hour poll,,
+peak_factor,2,ratio,ASSUMPTION,Model assumption (burst allowance),,
+util,0.6,share,ASSUMPTION,Model assumption,,Planned compute utilisation
+sites,2,sites,ASSUMPTION,Model assumption,,Active duplicate site sized for full peak
+live_passive,31.9,checks per s per A100,PROTO,Prototype benchmark (unpublished),,Controlled benchmark; buffalo_l stack
+live_prompted,15.6,checks per s per A100,PROTO,Prototype benchmark (unpublished),,
+prompted_share,0.2,share,ASSUMPTION,Model assumption,,
+embed_rate,3260.1,images per s per A100,PROTO,Prototype benchmark (unpublished),,
+search_rate_1M,9000,searches per s per A100 at 1M index,PROTO,Prototype benchmark (unpublished),,"Higher sharded throughput observed; 9,000/s used"
+search_index_ref,1000000,vectors,PROTO,Prototype benchmark (unpublished),,
+spare_per_tier,1,GPUs per tier per site,ASSUMPTION,Model assumption,,
+emb_dim,512,dimensions,PROTO,Prototype benchmark (unpublished),,InsightFace embeddings
+emb_bytes,4,bytes per dimension,ASSUMPTION,float32 IndexFlatL2,,
+gpu_mem_gb,80,GB,PRODUCT,A100 80 GB,,
+gpu_mem_usable,0.85,share,ASSUMPTION,Model assumption,,Usable share of GPU memory for index (memory check only)
+gpu_price,135.90,INR per GPU-hour,PRICE_2026,IndiaAI (2026),,GST added
+gpu_price_commercial,489.67,INR per GPU-hour,PRICE_2026,Microsoft (2026),,Excl. GST
+gst,0.18,share,RULE,GST,,
+full_days,14,days,ASSUMPTION,Model assumption (7 polling + 7 rehearsal days),,
+tail_days,90,days,ASSUMPTION,Model assumption,,
+tail_fraction,0.1,share,ASSUMPTION,Model assumption,,
+cert_ms_per_option,0.0472,core-seconds,PROTO,Prototype single-core benchmark (unpublished),,Certificate check timing
+ballot_options,16,options,DERIVED,8360 candidates/543 seats + NOTA,,
+cores_per_server,8,cores,PRODUCT,,,
+server8_price,38.47,INR per hour,PRICE_2026,Microsoft (2026),,Excl. GST
+server4_price,19.24,INR per hour,PRICE_2026,Microsoft (2026),,Excl. GST
+hsm_price,304.73,INR per hour,PRICE_2026,Microsoft (2026),,Excl. GST
+hsm_per_site,4,units,ASSUMPTION,Model assumption,,
+gw_per_R,500,requests per s per gateway,ASSUMPTION,Model assumption,,
+gw_extra,2,servers,ASSUMPTION,Model assumption,,
+ledger_peers_site,30,servers,ASSUMPTION,Design assumption (3 trustees x 2 peers x 5 clusters),,
+ordering_site,25,servers (4 vCPU),ASSUMPTION,Design assumption (5 clusters x 5),,
+view_audit_site,6,servers,ASSUMPTION,Model assumption,,
+dashboard_site,4,servers,ASSUMPTION,Model assumption,,
+monitoring_site,4,servers,ASSUMPTION,Model assumption,,
+store_attempt_kb,200,KB,ASSUMPTION,Model assumption,,Identity capture per attempt
+store_vote_kb,20,KB,ASSUMPTION,Model assumption,,Ledger and log per vote
+copies,2,copies,ASSUMPTION,Model assumption,,
+hot_months,3,months,ASSUMPTION,Model assumption,,
+cool_months,21,months,ASSUMPTION,Model assumption,,
+hot_price,1.90,INR per GB-month,PRICE_2026,Microsoft (2026),,
+cool_price,1.05,INR per GB-month,PRICE_2026,Microsoft (2026),,
+egress_mb_vote,0.2,MB,ASSUMPTION,Model assumption,,
+egress_fixed_gb,100000,GB,ASSUMPTION,Model assumption,,
+egress_price,7.14,INR per GB,PRICE_2026,Microsoft (2026) 10-50 TB tier,,Tier price applied to whole volume
+sms_price,0.13,INR per message,PRICE_2026,Fast2SMS (2026),,GST added
+sms_remote_per_attempt,2,messages,ASSUMPTION,Model assumption,,
+sms_booth,1,messages,ASSUMPTION,Model assumption,,
+terminals,2,voting terminals per booth,DESIGN,Design assumption,,
+sec_per_voter,60,seconds,PROTO,Prototype benchmark (unpublished),,
+booth_util,0.7,share,ASSUMPTION,Model assumption,,
+booth_floor,730,busiest-day booths,ASSUMPTION,Model assumption (~7.6 per constituency x 96),,
+tablet_price,33999,INR incl GST,PRICE_2026,Samsung India (2026),,4 per kit
+tablets_per_kit,4,units,DESIGN,,,
+printer_price,9650,INR excl GST,PRICE_2026,The IT Depot (2026),,
+ups_price,3300,INR incl GST,PRICE_2026,Pricee (2026),,2 per kit
+ups_per_kit,2,units,DESIGN,,,
+router_price,3000,INR,ASSUMPTION,Model assumption (no quotation),,
+access_aids,5000,INR,ASSUMPTION,Model assumption (no quotation),,
+kit_life,5,years,ASSUMPTION,Model assumption,,
+booth_staff,3,persons per booth-day,DESIGN,Design assumption,,1 presiding + 2 polling officials
+helpdesk_call_rate,0.05,share of remote voters,ASSUMPTION,Model assumption,,
+helpdesk_call_h,0.1,hours,ASSUMPTION,Model assumption,,
+helpdesk_day_h,8,hours,ASSUMPTION,Model assumption,,
+helpdesk_rate,1500,INR per agent-day,ASSUMPTION,Model assumption,,
+certification,10,INR crore per election,ASSUMPTION,Model assumption,,
+software_build,150,INR crore,ASSUMPTION,Model assumption (test value),,
+software_cycles,2,Lok Sabha cycles,ASSUMPTION,Model assumption,,
+estab_staff,150,staff,ASSUMPTION,Model assumption,,
+estab_cost,2500000,INR per staff-year,ASSUMPTION,Model assumption,,
+working_days,220,days per year,ASSUMPTION,Model assumption,,
+soc_analysts_shift,12,analysts,ASSUMPTION,Model assumption,,
+soc_shifts,3,shifts,ASSUMPTION,Model assumption,,
+soc_days,24,days,ASSUMPTION,Model assumption,,
+trustee_persons,5,persons per trustee,ASSUMPTION,Model assumption,,
+trustees,3,organisations,DESIGN,Design specification (three trustee organisations),,
+trustee_days,30,days,ASSUMPTION,Model assumption,,
+auditors,40,persons,ASSUMPTION,Model assumption,,
+auditor_days,30,days,ASSUMPTION,Model assumption,,
+remote_minutes_saved,50,minutes per remote vote,ASSUMPTION,Model assumption (illustration),,Citizen time only; not fiscal
+pilot_pcs,5,constituencies,SCENARIO,Design assumption,,
+pilot_electors_pc,1800000,electors,SCENARIO,Design assumption,,
+pilot_s,0.10,share,SCENARIO,Design assumption,,
+pilot_team,60,staff for one year,ASSUMPTION,Model assumption,,
+pilot_compute,0.88,INR crore,ASSUMPTION,Model assumption (lump sum),,Lump sum; not derived from other inputs
+audit_rate,0.05,share of supervised ballots opened,DESIGN_EXAMPLE,Design specification (one audit opening per 20 ballots),,Extension: opened ballots must be re-cast at the booth
+kiosk_visit_rate,0.02,share of remote final votes,ILLUSTRATIVE,Model assumption,,Extension: latest-ballot view visits; no evidence on uptake
+kiosk_minutes,3,minutes per visit,ILLUSTRATIVE,Model assumption,,Extension
+referral_rate,0.005,share of remote final votes,ILLUSTRATIVE,Model assumption,,Extension: identity flags referred to presiding officer
+referral_minutes,5,minutes per referral,ILLUSTRATIVE,Model assumption,,Extension; occupies one voting-terminal slot-equivalent per minute

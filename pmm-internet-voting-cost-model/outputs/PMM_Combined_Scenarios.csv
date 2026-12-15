@@ -1,0 +1,7 @@
+case,s,q,c_rs,C_cr,net_excl_evm_m05,net_incl_evm_m05,mstar_incl_evm,mstar_excl_evm
+Central (revised base),0.15,0.3,16682.0,238.4734,-106.7694,-49.2347,0.6301,0.9053
+Central (revised base),0.3,0.3,16682.0,334.562,-71.1539,43.9154,0.442,0.6351
+Favourable institutional case,0.15,0.2,21204.0,149.1325,18.2727,75.8074,0.3315,0.4454
+Favourable institutional case,0.3,0.2,21204.0,204.6252,130.1851,245.2545,0.2274,0.3056
+Adverse institutional case,0.15,0.4,12160.0,547.4868,-451.4839,-393.9492,1.7829,2.8514
+Adverse institutional case,0.3,0.4,12160.0,771.9647,-579.9588,-464.8895,1.257,2.0103

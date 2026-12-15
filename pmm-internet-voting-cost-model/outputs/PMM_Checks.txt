@@ -1,0 +1,169 @@
+PASS  Direct comparator (cr): model=2,232.0200 reference=2,232.0200 tol=0.005
+PASS  Comparator + 2026-27 BE (cr): model=2,532.0200 reference=2,532.0200 tol=0.005
+PASS  2019 cycle (cr): model=5,259.2100 reference=5,259.2100 tol=0.005
+PASS  Wider envelope (cr): model=4,957.0300 reference=4,957.0300 tol=0.005
+PASS  Cost per elector (Rs): model=22.7815 reference=22.7800 tol=0.005
+PASS  Cost per vote (Rs): model=34.5289 reference=34.5300 tol=0.005
+PASS  Cost per station (Rs): model=21,203.5369 reference=21,204.0000 tol=0.5
+PASS  2019 per station (Rs): model=50,674.1835 reference=50,674.0000 tol=0.5
+PASS  EVM stock (cr): model=4,602.7733 reference=4,602.7700 tol=0.005
+PASS  EVM per LS election (cr): model=767.1289 reference=767.1300 tol=0.005
+PASS  EVM per station e (Rs): model=7,287.5000 reference=7,288.0000 tol=0.5
+PASS  c_low per station (Rs): model=12,160.0000 reference=12,160.0000 tol=0.5
+PASS  Allowance total (cr): model=1,280.0394 reference=1,280.0000 tol=1.0
+PASS  Norm-based staff floor (million): model=5.0528 reference=5.0500 tol=0.005
+PASS  Booth kit (Rs): model=161,983.0000 reference=161,983.0000 tol=0.5
+PASS  Booth capacity (voters/day): model=924.0000 reference=924.0000 tol=0.001
+PASS  Liveness rate (/s): model=26.3860 reference=26.4000 tol=0.05
+PASS  Per-vote system cost (Rs): model=46.3962 reference=46.4000 tol=0.005
+PASS  Turnout V/E: model=0.6598 reference=0.6600 tol=0.0005
+NOTE  face-index size at 15%: N = 116,355,756 = 11.64 crore = 1.1636e+08. Per-GPU search rate = 77.35/s.
+PASS  [alt s=0.05] R: model=353.8821 reference=354.0000 tol=1.0
+PASS  [alt s=0.05] GPUs: model=60.0000 reference=60.0000 tol=0
+PASS  [alt s=0.05] GPU cost: model=0.5311 reference=0.5300 tol=0.006
+PASS  [alt s=0.05] cert servers: model=112.0000 reference=112.0000 tol=0
+PASS  [alt s=0.05] servers+HSM cost: model=2.0689 reference=2.0700 tol=0.006
+PASS  [alt s=0.05] storage+egress: model=0.1447 reference=0.1400 tol=0.006
+PASS  [alt s=0.05] SMS: model=0.9817 reference=0.9800 tol=0.006
+PASS  [alt s=0.05] busiest-day booths: model=1,896.0000 reference=1,896.0000 tol=0
+PASS  [alt s=0.05] booth-days: model=10,494.0000 reference=10,494.0000 tol=0
+PASS  [alt s=0.05] kit LS share: model=15.3560 reference=15.3600 tol=0.006
+PASS  [alt s=0.05] booth staff: model=10.3261 reference=10.3300 tol=0.006
+PASS  [alt s=0.05] helpdesk: model=2.1211 reference=2.1200 tol=0.006
+PASS  [alt s=0.05] TOTAL: model=172.7796 reference=172.7800 tol=0.006
+PASS  [alt s=0.15] R: model=1,061.6463 reference=1,062.0000 tol=1.0
+PASS  [alt s=0.15] GPUs: model=190.0000 reference=190.0000 tol=0
+PASS  [alt s=0.15] GPU cost: model=1.6819 reference=1.6800 tol=0.006
+PASS  [alt s=0.15] cert servers: model=334.0000 reference=334.0000 tol=0
+PASS  [alt s=0.15] servers+HSM cost: model=2.6644 reference=2.6600 tol=0.006
+PASS  [alt s=0.15] storage+egress: model=0.2657 reference=0.2700 tol=0.006
+PASS  [alt s=0.15] SMS: model=2.9451 reference=2.9500 tol=0.006
+PASS  [alt s=0.15] busiest-day booths: model=5,688.0000 reference=5,688.0000 tol=0
+PASS  [alt s=0.15] booth-days: model=31,482.0000 reference=31,482.0000 tol=0
+PASS  [alt s=0.15] kit LS share: model=46.0680 reference=46.0700 tol=0.006
+PASS  [alt s=0.15] booth staff: model=30.9783 reference=30.9800 tol=0.006
+PASS  [alt s=0.15] helpdesk: model=6.3632 reference=6.3600 tol=0.006
+PASS  [alt s=0.15] TOTAL: model=232.2165 reference=232.2200 tol=0.006
+PASS  [alt s=0.30] R: model=2,123.2926 reference=2,123.0000 tol=1.0
+PASS  [alt s=0.30] GPUs: model=464.0000 reference=464.0000 tol=0
+PASS  [alt s=0.30] GPU cost: model=4.1073 reference=4.1100 tol=0.006
+PASS  [alt s=0.30] cert servers: model=668.0000 reference=668.0000 tol=0
+PASS  [alt s=0.30] servers+HSM cost: model=3.5405 reference=3.5400 tol=0.006
+PASS  [alt s=0.30] storage+egress: model=0.4471 reference=0.4500 tol=0.006
+PASS  [alt s=0.30] SMS: model=5.8902 reference=5.8900 tol=0.006
+PASS  [alt s=0.30] busiest-day booths: model=11,375.0000 reference=11,375.0000 tol=0
+PASS  [alt s=0.30] booth-days: model=62,964.0000 reference=62,964.0000 tol=0
+PASS  [alt s=0.30] kit LS share: model=92.1278 reference=92.1300 tol=0.006
+PASS  [alt s=0.30] booth staff: model=61.9566 reference=61.9600 tol=0.006
+PASS  [alt s=0.30] helpdesk: model=12.7264 reference=12.7300 tol=0.006
+PASS  [alt s=0.30] TOTAL: model=322.0460 reference=322.0500 tol=0.006
+PASS  [alt] hosted computing at 15% (cr): model=4.6120 reference=4.6100 tol=0.006
+NOTE  certificate servers with ceiling at s=0.05: 112.0 (alternative convention 112, rounded to nearest)
+NOTE  certificate servers with ceiling at s=0.15: 336.0 (alternative convention 334, rounded to nearest)
+NOTE  certificate servers with ceiling at s=0.30: 670.0 (alternative convention 668, rounded to nearest)
+PASS  [alt] net 15%, m=0.5, c=12160: model=-78.6789 reference=-78.7000 tol=0.06
+PASS  [alt] net 15%, m=0.5, c=21204: model=-7.2767 reference=-7.3000 tol=0.06
+PASS  [alt] stations closed 15% m=0.5: model=78,949.8000 reference=78,950.0000 tol=0.5
+PASS  [alt] m* incl e, c_high, 15%: model=0.5162 reference=0.5200 tol=0.006
+PASS  [alt] m* incl e, c_low, 15%: model=0.7562 reference=0.7600 tol=0.006
+PASS  [alt] m* excl e, c_high, 15%: model=0.6936 reference=0.6900 tol=0.006
+PASS  [alt] m* excl e, c_low, 15%: model=1.2094 reference=1.2100 tol=0.006
+PASS  [alt] m* incl e, 2019 avg, 15%: model=0.2537 reference=0.2500 tol=0.006
+PASS  [alt] m* high c, s=0.3: model=0.3579 reference=0.3600 tol=0.006
+PASS  [alt] m* low c, s=0.3: model=0.5244 reference=0.5200 tol=0.006
+PASS  [alt] m* high c, s=0.05: model=1.1522 reference=1.1500 tol=0.006
+PASS  [alt] m* low c, s=0.05: model=1.6880 reference=1.6900 tol=0.006
+PASS  [alt] person-days saved 15% m=0.5: model=1,515,840.0000 reference=1,515,840.0000 tol=1000
+PASS  [alt] booth person-days 15%: model=453,340.8000 reference=453,341.0000 tol=2
+PASS  [alt] added person-days 15%: model=499,140.1695 reference=499,140.0000 tol=5
+PASS  [alt] net person-day reduction 15% m=0.5 (lakh): model=10.1670 reference=10.1700 tol=0.006
+PASS  [alt] citizen hours 15% (crore): model=5.6562 reference=5.6600 tol=0.006
+PASS  [alt] cost per online vote s=0.05: model=53.4573 reference=53.4600 tol=0.02
+PASS  [alt] cost per online vote s=0.15: model=23.9489 reference=23.9500 tol=0.02
+PASS  [alt] cost per online vote s=0.3: model=16.6066 reference=16.6100 tol=0.02
+PASS  [alt] full replacement booth-days: model=699,590.0000 reference=699,590.0000 tol=1
+PASS  [alt] full replacement busiest-day booths: model=126,387.0000 reference=126,387.0000 tol=5
+PASS  [alt] full replacement kit LS share (cr): model=1,023.6273 reference=1,023.6000 tol=0.2
+PASS  [alt] full replacement booth officials (cr): model=688.3966 reference=688.4000 tol=0.1
+DIFF  [alt] full replacement new cost (cr): model=1,898.1897 reference=1,880.7000 tol=0.5
+PASS  [alt] full replacement saving (cr): model=2,047.1683 reference=2,047.2000 tol=0.1
+DIFF  [alt] full replacement net (cr): model=148.9786 reference=166.5000 tol=0.5
+PASS  [alt] access-network booth officials (cr): model=1,035.8214 reference=1,035.8000 tol=0.1
+PASS  [alt] access-network kits (cr): model=1,555.0368 reference=1,555.0000 tol=0.5
+DIFF  [alt] access-network new cost (cr): model=2,777.0240 reference=2,759.5000 tol=0.5
+DIFF  [alt] access-network net (cr): model=-729.8557 reference=-712.3000 tol=0.5
+PASS  [alt] pilot online votes: model=594,000.0000 reference=594,000.0000 tol=1
+PASS  [alt] pilot booths: model=193.0000 reference=193.0000 tol=0
+PASS  [alt] pilot total (cr): model=29.2532 reference=29.2500 tol=0.01
+PASS  [alt] pilot per vote (Rs): model=492.4782 reference=493.0000 tol=1.0
+PASS  [alt] central case midpoint net: model=-42.9778 reference=-43.0000 tol=0.06
+PASS  [alt] tornado row 1 low (Share of freed equivalents rationalised (base 0.5)): model=-232.2165 reference=-232.2000 tol=0.15
+PASS  [alt] tornado row 1 high (Share of freed equivalents rationalised (base 0.5)): model=146.2609 reference=146.3000 tol=0.15
+DIFF  [alt] tornado row 2 low (Lok Sabha share of shared assets (base 1/2)): model=16.1282 reference=17.3000 tol=0.15
+PASS  [alt] tornado row 2 high (Lok Sabha share of shared assets (base 1/2)): model=-220.2957 reference=-220.3000 tol=0.15
+PASS  [alt] tornado row 3 low (Internet share s (base 15%)): model=-109.7000 reference=-109.7000 tol=0.15
+PASS  [alt] tornado row 3 high (Internet share s (base 15%)): model=56.4315 reference=56.4000 tol=0.15
+PASS  [alt] tornado row 4 low (Permanent establishment staff (base 150)): model=3.8972 reference=3.9000 tol=0.15
+PASS  [alt] tornado row 4 high (Permanent establishment staff (base 150)): model=-136.7278 reference=-136.7000 tol=0.15
+PASS  [alt] tornado row 5 low (Cost per permanent staff (base Rs 25 lakh)): model=-5.4778 reference=-5.5000 tol=0.15
+PASS  [alt] tornado row 5 high (Cost per permanent staff (base Rs 25 lakh)): model=-99.2278 reference=-99.2000 tol=0.15
+PASS  [alt] tornado row 6 low (Supervised share q (base 30%)): model=6.1519 reference=6.2000 tol=0.15
+PASS  [alt] tornado row 6 high (Supervised share q (base 30%)): model=-92.0993 reference=-92.1000 tol=0.15
+PASS  [alt] tornado row 7 low (Avoidable conduct cost c (base midpoint)): model=-78.6789 reference=-78.7000 tol=0.15
+PASS  [alt] tornado row 7 high (Avoidable conduct cost c (base midpoint)): model=-7.2767 reference=-7.3000 tol=0.15
+PASS  [alt] tornado row 8 low (Software build (base Rs 150 crore)): model=-24.2278 reference=-24.2000 tol=0.15
+PASS  [alt] tornado row 8 high (Software build (base Rs 150 crore)): model=-80.4778 reference=-80.5000 tol=0.15
+PASS  [alt] tornado row 9 low (Booth utilisation (base 70%)): model=-25.8564 reference=-25.9000 tol=0.15
+PASS  [alt] tornado row 9 high (Booth utilisation (base 70%)): model=-73.7949 reference=-73.8000 tol=0.15
+PASS  [alt] tornado row 10 low (Booth equipment life (base 5 years)): model=-29.8155 reference=-29.8000 tol=0.15
+PASS  [alt] tornado row 10 high (Booth equipment life (base 5 years)): model=-73.6898 reference=-73.7000 tol=0.15
+PASS  [alt] tornado row 11 low (Certification per election (base Rs 10 crore)): model=-37.9778 reference=-38.0000 tol=0.15
+PASS  [alt] tornado row 11 high (Certification per election (base Rs 10 crore)): model=-57.9778 reference=-58.0000 tol=0.15
+PASS  [alt] tornado row 12 low (Officials per booth (base 3)): model=-33.1554 reference=-33.2000 tol=0.15
+PASS  [alt] tornado row 12 high (Officials per booth (base 3)): model=-52.8002 reference=-52.8000 tol=0.15
+PASS  [alt] tornado row 13 low (Helpdesk contact rate (base 5%)): model=-39.1599 reference=-39.2000 tol=0.15
+PASS  [alt] tornado row 13 high (Helpdesk contact rate (base 5%)): model=-49.3410 reference=-49.3000 tol=0.15
+PASS  [alt] tornado row 14 low (Service operating window (base 90 days)): model=-41.1024 reference=-41.1000 tol=0.15
+PASS  [alt] tornado row 14 high (Service operating window (base 90 days)): model=-45.7909 reference=-45.8000 tol=0.15
+PASS  [alt] tornado row 15 low (GPU price (base IndiaAI)): model=-42.9778 reference=-43.0000 tol=0.15
+PASS  [alt] tornado row 15 high (GPU price (base IndiaAI)): model=-47.3560 reference=-47.4000 tol=0.15
+PASS  [alt] tornado row 16 low (Attempts per accepted vote (base 1.2)): model=-42.5077 reference=-42.5000 tol=0.15
+PASS  [alt] tornado row 16 high (Attempts per accepted vote (base 1.2)): model=-44.3645 reference=-44.4000 tol=0.15
+PASS  [alt] tornado row 17 low (Peak factor (base 2)): model=-42.3582 reference=-42.4000 tol=0.15
+PASS  [alt] tornado row 17 high (Peak factor (base 2)): model=-44.2150 reference=-44.2000 tol=0.15
+PASS  [alt] tornado row 18 low (Redundancy (base two sites)): model=-40.8046 reference=-40.8000 tol=0.15
+PASS  [alt] tornado row 18 high (Redundancy (base two sites)): model=-42.9778 reference=-43.0000 tol=0.15
+PASS  [alt] tornado row 19 low (Ballot options (base 16)): model=-42.6621 reference=-42.7000 tol=0.15
+PASS  [alt] tornado row 19 high (Ballot options (base 16)): model=-43.4990 reference=-43.5000 tol=0.15
+PASS  [alt] tornado row 20 low (Face-search index (base exact)): model=-42.5883 reference=-42.6000 tol=0.15
+PASS  [alt] tornado row 20 high (Face-search index (base exact)): model=-42.9778 reference=-43.0000 tol=0.15
+PASS  [alt] tornado row 21 low (Prompted liveness share (base 20%)): model=-42.8716 reference=-42.9000 tol=0.15
+PASS  [alt] tornado row 21 high (Prompted liveness share (base 20%)): model=-43.2787 reference=-43.3000 tol=0.15
+PASS  [alt] tornado row 22 low (Retention of stored data (base 24 months)): model=-42.8653 reference=-42.9000 tol=0.15
+PASS  [alt] tornado row 22 high (Retention of stored data (base 24 months)): model=-43.2027 reference=-43.2000 tol=0.15
+NOTE  2019-cycle attribution bounds: excl. 2023-24 = 3708.27; base attribution = 5259.21; incl. 2018-19 = 5733.46 crore
+NOTE  2014 releases in the inputs sum to 2754.67 crore (not independently checked)
+
+REVISED MODEL HEADLINES (s=0.15, q=0.3)
+  R = 1,061.6463
+  G = 190.0000
+  cert_servers = 336.0000
+  B = 6,304.0000
+  BD = 34,893.0000
+  per_booth_day_rs = 9,240.0000
+  hosted = 4.6170
+  sms = 2.9451
+  helpdesk = 6.3632
+  booth_staff = 32.2411
+  booth_kit = 51.0570
+  certification = 10.0000
+  software = 37.5000
+  establishment = 93.7500
+  total = 238.4734
+  added_pd = 548,258.5695
+  C(s=0.05) revised = 174.87; alternative = 172.78
+  C(s=0.15) revised = 238.47; alternative = 232.22
+  C(s=0.3) revised = 334.56; alternative = 322.05
+  m* 15% incl e (low) = 0.777; excl e = 1.242
+  m* 15% incl e (high) = 0.530; excl e = 0.712
+  Net central case, revised, incl e: -84.9 to -13.5 crore
